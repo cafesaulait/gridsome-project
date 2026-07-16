@@ -1,29 +1,3 @@
-/* body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    background-color: #fcefb4;
-}
-
-div {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    padding: 20px;
-    text-align: center;
-    width: 30rem;
-    background-color: #fff;
-    border-radius: 30px;
-}
-
-section#reseaux-sociaux {
-    display: flex;
-    gap: 20px;
-    margin-top: 20px;
-}*/
-
 @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap');
 
 * {

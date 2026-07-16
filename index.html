@@ -7,6 +7,90 @@
         <link rel="stylesheet" href="css/style.css">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="description" content="Carte de visite d'Angélina CHADES, développeur web.">
+
+        <style>
+            @import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap');
+
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                min-height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-family: 'Fredoka', sans-serif;
+                background: linear-gradient(135deg, #FFE9A8 0%, #FFC9DE 50%, #B8E8FF 100%);
+                background-size: 200% 200%;
+                animation: gradientShift 8s ease infinite;
+            }
+
+            @keyframes gradientShift {
+                0% { background-position: 0% 50%; }
+                50% { background-position: 100% 50%; }
+                100% { background-position: 0% 50%; }
+            }
+
+            body > div {
+                background: #FFFDF7;
+                padding: 2.5rem 3rem;
+                border-radius: 30px;
+                border: 4px solid #2E2E2E;
+                box-shadow: 8px 8px 0 #2E2E2E;
+                text-align: center;
+                max-width: 350px;
+            }
+
+            h1 {
+                font-size: 1.8rem;
+                color: #2E2E2E;
+                margin-bottom: 1rem;
+            }
+
+            img[alt="Un canard"] {
+                animation: float 3s ease-in-out infinite;
+                margin: 0.5rem 0;
+            }
+
+            @keyframes float {
+                0%, 100% { transform: translateY(0) rotate(-2deg); }
+                50% { transform: translateY(-15px) rotate(2deg); }
+            }
+
+            p {
+                font-size: 1.1rem;
+                font-weight: 600;
+                color: #FF6B9D;
+                background: #FFF3F8;
+                display: inline-block;
+                padding: 0.3rem 1rem;
+                border-radius: 20px;
+                margin: 0.8rem 0 1.5rem;
+                border: 2px dashed #FF6B9D;
+            }
+
+            #reseaux-sociaux {
+                display: flex;
+                justify-content: center;
+                gap: 1.5rem;
+            }
+
+            #reseaux-sociaux img {
+                width: 45px;
+                transition: transform 0.25s ease, filter 0.25s ease;
+            }
+
+            #reseaux-sociaux a:hover img {
+                transform: scale(1.2) rotate(-8deg);
+            }
+
+            #reseaux-sociaux a:nth-child(2):hover img {
+                transform: scale(1.2) rotate(8deg);
+            }
+        </style>
     </head>
     <body>
         <div>
