@@ -1,5 +1,6 @@
 import { gsap } from "gsap";
 import "../css/style.css";
+import "../favicon.ico";
 
 // ma premiere timeline avec gsap
 gsap.timeline().to(".box", { rotation: 0, x: 0, y:0, duration: 1 })

@@ -31,6 +31,13 @@ module.exports = {
                 generator: {
                     filename: 'css/[name][ext]',
                 }
+            },
+            {
+                test: /\.ico$/i,
+                type: 'asset/resource',
+                generator: {
+                    filename: '[name][ext]',
+                }
             }
         ],
     },
