@@ -15,6 +15,7 @@ body {
     background: linear-gradient(135deg, #FFE9A8 0%, #FFC9DE 50%, #B8E8FF 100%);
     background-size: 200% 200%;
     animation: gradientShift 8s ease infinite;
+    overflow: hidden;
 }
 
 @keyframes gradientShift {
@@ -31,6 +32,13 @@ body > div {
     box-shadow: 8px 8px 0 #2E2E2E;
     text-align: center;
     max-width: 350px;
+    transform: 
+        rotate(-27deg)
+        translateX(-100px);
+
+    display: flex;
+    align-items: center;
+    flex-direction: column;
 }
 
 h1 {
@@ -39,14 +47,11 @@ h1 {
     margin-bottom: 1rem;
 }
 
-img[alt="Un canard"] {
-    animation: float 3s ease-in-out infinite;
+.duck {
     margin: 0.5rem 0;
-}
-
-@keyframes float {
-    0%, 100% { transform: translateY(0) rotate(-2deg); }
-    50% { transform: translateY(-15px) rotate(2deg); }
+    transform:
+        translateX(-100px);
+    opacity: 0;
 }
 
 p {

@@ -25,6 +25,13 @@ module.exports = {
                     filename: 'img/[name][ext]',
                 },
             },
+            {
+                test: /\.css$/i,
+                type: 'asset/resource',
+                generator: {
+                    filename: 'css/[name][ext]',
+                }
+            }
         ],
     },
     plugins: [
